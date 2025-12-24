@@ -1,0 +1,16 @@
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\MyContacts.exe.config
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\MyContacts.exe
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\MyContacts.pdb
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.csproj.AssemblyReference.cache
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.Properties.Resources.resources
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.csproj.GenerateResource.cache
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.csproj.CoreCompileInputs.cache
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.exe
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.pdb
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.Form1.resources
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.AdOrEditFrm.resources
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\EntityFramework.dll
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\EntityFramework.xml
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\saman\Desktop\cSharp toplearn\myContacts\myContacts\obj\Debug\MyContacts.csproj.Up2Date
